@@ -12,6 +12,7 @@ import publicationsRouter from "./modules/publications/publications.routes.js";
 import { programmesRouter } from "./modules/programmes/programmes.routes.js";
 import { bookstoreRouter } from "./modules/bookstore/bookstore.routes.js";
 import formatterRouter from "./modules/formatter/formatter.routes.js";
+import { paymentsRouter } from "./modules/payments/payments.routes.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 import { requestTiming } from "./middleware/requestTiming.js";
 
@@ -70,6 +71,7 @@ app.use("/api/publications", publicationsRouter);
 app.use("/api/programmes", programmesRouter);
 app.use("/api/bookstore", bookstoreRouter);
 app.use("/api/formatter", formatterRouter);
+app.use("/api/payments", paymentsRouter);
 
 // Ensure any unhandled /api route returns JSON 404 rather than HTML
 app.use("/api/*", (_req, res) => {
