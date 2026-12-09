@@ -14,7 +14,7 @@ const envSchema = z.object({
   // Optional override. Defaults to <backend>/uploads.
   UPLOADS_DIR: z.string().optional(),
   RAZORPAY_KEY_ID: z.string().default("rzp_live_U7A7l4OdkuU9Bv"),
-  RAZORPAY_KEY_SECRET: z.string().default(""),
+  RAZORPAY_KEY_SECRET: z.string().default("Sy54LL043UJ2DRBcM3j5yLrl"),
 });
 
 const parsed = envSchema.safeParse(process.env);
